@@ -1,0 +1,11 @@
+  _________            .__                  _____ __________.___ 
+ /   _____/____________|__| ____    ____   /  _  \\______   \   |
+ \_____  \\____ \_  __ \  |/    \  / ___\ /  /_\  \|     ___/   |
+ /        \  |_> >  | \/  |   |  \/ /_/  >    |    \    |   |   |
+/_______  /   __/|__|  |__|___|  /\___  /\____|__  /____|   |___|
+========\/|__|=================\//_____/=========\/==============
+
+${AnsiColor.DEFAULT}
+:: ${spring.application.name} :: ${application.formatted-version}
+:: Spring Boot ${spring-boot.formatted-version} ::
+:: Active Profile: ${spring.profiles.active:default} ::
